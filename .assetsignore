@@ -1,0 +1,5 @@
+.git
+.agent-dashboard
+.wrangler
+wrangler.jsonc
+.gitignore

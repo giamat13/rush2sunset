@@ -1,11 +1,30 @@
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-81BK5LWZLW"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-81BK5LWZLW');
+addEventListener('click',e=>{
+ const b=e.target.closest?.('button,a');if(!b)return;
+ gtag('event','button_click',{button:b.id||b.dataset.level||b.getAttribute('aria-label')||b.textContent.trim().slice(0,40),label:(b.getAttribute('aria-label')||b.textContent).trim().slice(0,100)});
+},true);
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#120c35">
 <title>rush2sunset • מרוץ אל השקיעה</title>
 <meta name="description" content="מרוץ אינסופי בארבעה אזורים, עם מוסך, משימות יומיות וספרינט נגד השעון.">
+<link rel="canonical" href="https://rush2sunset.giamat13.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="rush2sunset • מרוץ אל השקיעה">
+<meta property="og:description" content="מרוץ אינסופי בארבעה אזורים, עם מוסך, משימות יומיות וספרינט נגד השעון.">
+<meta property="og:url" content="https://rush2sunset.giamat13.com/">
+<meta property="og:image" content="https://rush2sunset.giamat13.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{color-scheme:dark;--pad:max(20px,min(3.7vh,3vw));--control:clamp(44px,5.9vh,58px);--gold:#ffe43d;--light:#fefaff;--dark:#1a0d36}
